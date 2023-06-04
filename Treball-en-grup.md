@@ -3,7 +3,7 @@ Per a jugar es juga amb les fletxes i per pausar el joc es la "P", en aquest men
 
 ***
 
-#INTRODUCCIÓ, LOGO I CSS
+# INTRODUCCIÓ, LOGO I CSS
 Per a crear aquesta pràctica, vam començar reunint-nos per a tractar la idea bàsica i el disseny primari del joc. Un cop vam fer la pluja d'idees i ja teníem diverses propostes consensuades i realistes sobre la taula, vam exposar els pros i contres de cadascuna, i ho vam sotmetre a votació, resultant així la proposta guanyadora, el joc finalment creat.
 
 Un cop ja vam tenir en ment l'estil i el disseny, va ser el torn de crear el menú i el CSS d'aquest. Volíem que fos una interfície simple i neta, principalment composta per colors i tonalitats clares, amb els objectes estrictament necessaris, i que el protagonisme se'l endús el fons de la imatge.
