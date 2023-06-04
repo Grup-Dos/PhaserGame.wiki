@@ -8,7 +8,9 @@ Per a crear aquesta pràctica, vam començar reunint-nos per a tractar la idea b
 
 Un cop ja vam tenir en ment l'estil i el disseny, va ser el torn de crear el menú i el CSS d'aquest. Volíem que fos una interfície simple i neta, principalment composta per colors i tonalitats clares, amb els objectes estrictament necessaris, i que el protagonisme se'l endús el fons de la imatge.
 
-Amb el CSS ja complet, va ser el torn de crear el logo del joc en SVG, que havia de veure's representat en el menú principal. Vam decidir fer un logo que representés un vaixell simple de pesca, de color marró, per a intentar recordar a la fusta, i d'aquesta manera, encara fer que el vaixell fos més humil. Un cop ja va estar conclòs, el vam situar en la cantonada inferior-dreta, amb una mida certament reduïda; ja que com he comentat amb anterioritat, volíem que fos una interfície el més neta possible i amb els menys elements implementats.
+Amb el CSS ja complet, va ser el torn de crear el logo del joc en SVG, que havia de veure's representat en el menú principal. Vam decidir fer un logo que representés un vaixell simple de pesca, de color marró, per a intentar recordar a la fusta, i d'aquesta manera, encara fer que el vaixell fos més humil. A més a més, a bord del vaixell vam situar una persona llençant una canya, simulant óbviament l'acció de pescar. 
+
+Un cop ja va estar conclòs, el vam situar en la part superior-central de la pantalla, just entre el títol del joc i el primer botó de la interfície, amb una mida certament reduïda; ja que com he comentat amb anterioritat, volíem que fos una interfície el més neta possible i amb els menys elements implementats. En passar per sobre amb el mouse, el logo canvia de color a una tonalitat blavosa, elimina a la persona pescadora, i redueix una mica, encara més, el seu tamany
 
 ***
 # POL, ET TOCA 
