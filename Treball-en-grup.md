@@ -26,6 +26,11 @@ El sistema de guardat serveix per continuar l'última partida que el jugador ha 
 
 ![asfsf1](https://github.com/Grup-Dos/PhaserGame/assets/118139608/59dab5fc-1d69-46ce-bc99-c1886a5587ee)
 
+Després per continuar la partida el jugador ha de clicar el botó "Load Game" del menú principal. Si el jugador no tenia cap partida guardada sortirà un alerta avisant-lo.
+
+![hjf3](https://github.com/Grup-Dos/PhaserGame/assets/118139608/02066271-aa09-4eac-a8a0-2fc2bd325bd6)
+
+
 ***
 
 
