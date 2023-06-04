@@ -17,7 +17,7 @@ Amb el CSS ja complet, va ser el torn de crear el logo del joc en SVG, que havia
 Un cop ja va estar conclòs, el vam situar en la part superior-central de la pantalla, just entre el títol del joc i el primer botó de la interfície, amb una mida certament reduïda; ja que com he comentat amb anterioritat, volíem que fos una interfície el més neta possible i amb els menys elements implementats. En passar per sobre amb el mouse, el logo canvia de color a una tonalitat blavosa, elimina a la persona pescadora, i redueix una mica, encara més, el seu tamany
 
 ***
-# POL, ET TOCA 
+# Sprites i Guardat de partides 
 
 ***
 
