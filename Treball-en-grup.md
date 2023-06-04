@@ -30,6 +30,9 @@ Després per continuar la partida el jugador ha de clicar el botó "Load Game" d
 
 ![hjf3](https://github.com/Grup-Dos/PhaserGame/assets/118139608/02066271-aa09-4eac-a8a0-2fc2bd325bd6)
 
+Si ja tenia una partida guardada es crea una Item al localStorage que es diu "c_partida" i després es carrega l'html de joc principal. L'item "c_partida" serveix per comprovar si s'ha de carregar la partida carregada o una de nova en el codi de game.js. Un cop comprovat es carreguen els valors per defecte o els de la partida guardada.
+![kgjffyj2](https://github.com/Grup-Dos/PhaserGame/assets/118139608/79e4d901-3d3a-4dfc-8d6c-039a7f8afbcc)
+
 
 ***
 
