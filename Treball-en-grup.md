@@ -20,6 +20,9 @@ Un cop ja va estar conclòs, el vam situar en la part superior-central de la pan
 
 ***
 # Sprites i Guardat de partides 
+Alguns dels sprites estan fets amb inkscape i altres són png d'internet escalats amb la mida adequada a l'inkscape.
+
+El sistema de guardat serveix per continuar l'última partida que el jugador ha jugat i ha deixat a mitges clicant el botó "Exit and Save" del menú de pausa. Per guardar-ho hem modificat el codi game.js penjant els valors de la partida al localStorage modificant la funció del exitButton.
 
 ***
 
