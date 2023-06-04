@@ -24,6 +24,8 @@ Alguns dels sprites estan fets amb inkscape i altres són png d'internet escalat
 
 El sistema de guardat serveix per continuar l'última partida que el jugador ha jugat i ha deixat a mitges clicant el botó "Exit and Save" del menú de pausa. Per guardar-ho hem modificat el codi game.js penjant els valors de la partida al localStorage modificant la funció del exitButton.
 
+![asfsf1](https://github.com/Grup-Dos/PhaserGame/assets/118139608/59dab5fc-1d69-46ce-bc99-c1886a5587ee)
+
 ***
 
 
