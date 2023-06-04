@@ -1,5 +1,9 @@
-# COMANDES BÀSIQUES
-Per a jugar es juga amb les fletxes i per pausar el joc es la "P", en aquest menu de "pause" pots millorar la vida i el multiplicador de punts.
+# COMANDES BÀSIQUES + OBJECTIU DEL JOC
+En aquest joc anomenat, _Tales of the Trawler _ es juga amb les fletxes. Altres controls bàsics són: la "P", en prèmer aquesta tecla, es mostra el menú de "pause", i si tens els punts que es requereixen, pots millorar la vida i el multiplicador de punts.
+
+L'objectiu principal del joc és arribar a la màxima profunditat permesa, simulant així, que ens pesquem a nosaltres mateixos.
+
+Per a aconseguir aquesta meta, hem d'evitar col·lisionar amb els objectes que hi ha pel camí ressaltats i/o bordejats en color vermell, ja que en mantenir contacte amb aquests elements, perdrem punts de vida, i òbviament, en quan els punts de vida arribin a 0, el joc finalitza.
 
 ***
 
